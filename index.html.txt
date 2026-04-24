@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Krishna Wire Industries</title>
+
+<style>
+
+body {
+
+    margin:0;
+
+    font-family: Arial;
+
+    background:#0b0b0b;
+
+    color:white;
+
+    text-align:center;
+
+}
+
+.hero {
+
+    padding:60px 20px;
+
+}
+
+h1 {
+
+    color:#ff6a00;
+
+    font-size:32px;
+
+}
+
+.btn {
+
+    display:block;
+
+    margin:10px auto;
+
+    padding:15px;
+
+    background:#ff6a00;
+
+    color:white;
+
+    text-decoration:none;
+
+    width:80%;
+
+    max-width:300px;
+
+    border-radius:5px;
+
+}
+
+.section {
+
+    padding:30px 20px;
+
+}
+
+.card {
+
+    background:#1a1a1a;
+
+    margin:10px;
+
+    padding:15px;
+
+    border-radius:8px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="hero">
+
+<h1>HB | MS | Boron | EN8 Wire Manufacturer</h1>
+
+<p>Direct Factory Supply | Best Price</p>
+
+<a class="btn" href="tel:8283007600">📞 Call Now</a>
+
+<a class="btn" href="https://wa.me/918283007600">💬 WhatsApp</a>
+
+</div>
+
+<div class="section">
+
+<h2>Our Products</h2>
+
+<div class="card">HB Wire – Nails & Fasteners</div>
+
+<div class="card">MS Wire – Construction</div>
+
+<div class="card">Boron Wire – High Tensile</div>
+
+<div class="card">EN8 Wire – Engineering</div>
+
+</div>
+
+<div class="section">
+
+<h2>Get Quote Now</h2>
+
+<p>Call or WhatsApp for best price</p>
+
+</div>
+
+</body>
+
+</html>
